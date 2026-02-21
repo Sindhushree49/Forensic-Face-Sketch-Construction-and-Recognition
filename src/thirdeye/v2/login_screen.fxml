@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/11.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="thirdeye.v2.Login_screenController"
+            prefWidth="600.0" prefHeight="300.0">
+
+    <children>
+        <VBox alignment="CENTER" spacing="10.0"
+              AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0"
+              AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0">
+            <padding>
+                <Insets top="40" bottom="40" left="40" right="40"/>
+            </padding>
+
+            <children>
+                <Label text="THIRDEYE LOGIN"
+                       style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+                <!-- IDs match Java: TextField email; -->
+                <TextField fx:id="email"
+                           promptText="Email"
+                           prefWidth="300"/>
+
+                <!-- IDs match Java: PasswordField password; -->
+                <PasswordField fx:id="password"
+                               promptText="Password"
+                               prefWidth="300"/>
+
+                <!-- Calls handleSignIn(...) in controller -->
+                <Button fx:id="signInButton"
+                        text="SIGN IN"
+                        prefWidth="150"
+                        onAction="#handleSignIn"/>
+
+                <!-- Error label -->
+                <Label fx:id="errorLabel"
+                       textFill="red"
+                       style="-fx-font-size: 12px;"/>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

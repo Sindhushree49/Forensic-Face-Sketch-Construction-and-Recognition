@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="thirdeye.v2.DashboardController">
+
+    <!-- CENTER: Sketch Area -->
+    <center>
+        <AnchorPane fx:id="sketch"
+                    prefWidth="700.0"
+                    prefHeight="600.0"
+                    style="-fx-background-color: white; -fx-border-color: #ddd;">
+            <!-- Sketch drawing area -->
+        </AnchorPane>
+    </center>
+
+    <!-- RIGHT: Gallery Scroll -->
+    <right>
+        <ScrollPane fitToWidth="true" prefWidth="320.0">
+            <content>
+                <FlowPane fx:id="gallery"
+                          hgap="10.0"
+                          vgap="10.0"
+                          prefWrapLength="300.0"
+                          style="-fx-background-color: #ffffff;">
+                    <padding>
+                        <Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/>
+                    </padding>
+                </FlowPane>
+            </content>
+        </ScrollPane>
+    </right>
+
+    <!-- BOTTOM: Buttons -->
+    <bottom>
+        <HBox spacing="10.0">
+            <padding>
+                <Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/>
+            </padding>
+
+            <children>
+                <Button text="Head" onAction="#showHead"/>
+                <Button text="Hair" onAction="#showHair"/>
+                <Button text="Eyes" onAction="#showEyes"/>
+                <Button text="Brows" onAction="#showEyebrows"/>
+                <Button text="Nose" onAction="#showNose"/>
+                <Button text="Lips" onAction="#showLips"/>
+                <Button text="Mustach" onAction="#showMustach"/>
+                <Button text="More" onAction="#showMore"/>
+                <Button text="Save" onAction="#onSave"/>
+                <Button text="Reset" onAction="#onReset"/>
+                <Button text="Compare" onAction="#onCompare"/>
+            </children>
+        </HBox>
+    </bottom>
+
+</BorderPane>

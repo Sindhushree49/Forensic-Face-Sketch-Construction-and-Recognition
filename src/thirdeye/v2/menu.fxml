@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/11.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="thirdeye.v2.Login_screenController"
+            prefWidth="1024.0" prefHeight="600.0"
+            style="-fx-background-color: linear-gradient(to bottom, #0A0A0A, #171717);">
+
+    <children>
+
+        <!-- Center area -->
+        <VBox spacing="20" layoutX="260" layoutY="80">
+            <children>
+
+                <!-- Top Row -->
+                <HBox spacing="20">
+                    <children>
+                        <ImageView fitWidth="140" fitHeight="140">
+                            <image>
+                                <Image url="@login.jpg"/>
+                            </image>
+                        </ImageView>
+                        <Label text="THIRDEYE"
+                               style="-fx-text-fill: white; -fx-font-size:36px; -fx-font-weight:bold;"/>
+                    </children>
+                </HBox>
+
+                <!-- Login Box -->
+                <VBox spacing="10"
+                      style="-fx-padding: 20; -fx-background-color: rgba(255,255,255,0.10); -fx-background-radius: 12;">
+                    <children>
+
+                        <Label text="Login"
+                               style="-fx-text-fill: white; -fx-font-size:24px; -fx-font-weight:bold;"/>
+
+                        <TextField fx:id="email" promptText="Email"/>
+                        <PasswordField fx:id="password" promptText="Password"/>
+
+                        <Button text="SIGN IN"
+                                onAction="#handleSignIn"
+                                style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight:bold;"/>
+
+                        <Label fx:id="error" textFill="salmon"/>
+                        <Label fx:id="loginerror" textFill="lightgreen"/>
+
+                    </children>
+                </VBox>
+
+            </children>
+        </VBox>
+
+    </children>
+</AnchorPane>
